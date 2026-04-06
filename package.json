@@ -1,0 +1,12 @@
+{
+  "name": "internship-nodejs",
+  "version": "1.0.0",
+  "description": "Отборочное задание: Git, NPM, модули, Event Loop",
+  "main": "scheduler.js",
+  "scripts": {
+    "start": "node scheduler.js"
+  },
+  "keywords": ["nodejs", "internship", "event-loop"],
+  "author": "Ваше Имя",
+  "license": "ISC"
+}
